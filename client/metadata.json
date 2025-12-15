@@ -1,0 +1,8 @@
+{
+  "name": "BharatHireAI",
+  "description": "An intelligent HRMS module for AI-driven candidate interviewing, resume screening, and body language analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
